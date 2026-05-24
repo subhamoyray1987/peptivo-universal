@@ -1,0 +1,1484 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peptivo</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700,800&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+    <!-- Slick Slider CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css" />
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style-new.css">
+
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container d-flex align-items-center justify-content-between">
+
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <img src="images/peptivo_logo.png" alt="" srcset="" class="img-fluid logo">
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+                aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+
+                <div class="custom-hamburger" id="hamburgerBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-center" id="navMenu">
+                <ul class="navbar-nav d-flex align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link active" href="#calculator">Calculate</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#video">Video</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#science">Science</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#how-it-works">How It Works</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#doctors">Doctors</a></li>
+                    <li class="nav-item desktop-hide-mobile-show">
+                        <a href="#" class="btn btn-appointment">Get It Now</a>
+                    </li>
+                </ul>
+            </div>
+
+            <a href="#" class="btn btn-appointment mobile-hide">Get It Now</a>
+
+        </div>
+    </nav>
+
+    <!-- ================= HERO ================= -->
+    <section class="hero-section">
+
+        <!-- Animated SVG Background Layer -->
+        <div class="hero-bg-layer"></div>
+
+        <div class="container h-100">
+            <div class="hero-wrapper d-flex flex-column flex-lg-row align-items-center h-100">
+
+                <!-- LEFT CONTENT -->
+
+                <div class="hero-content">
+
+                    <!-- Rating Section -->
+                    <div class="hero-rating d-flex align-items-center mb-3">
+                        <div class="rating-stars">
+                            ★ ★ ★ ★ ★
+                        </div>
+                        <span class="ms-2 rating-text">
+                            (4.8) Excellent! Over 100,000+ happy customers
+                        </span>
+                    </div>
+
+                    <h1>Ready to get serious about weight loss?</h1>
+
+                    <p>
+                        Fat loss made easy with personalized care and GLP-1 medications
+                    </p>
+
+                    <p>
+                        Starting at <strong>$147</strong> – Compounded <strong>GLP-1 medications</strong>
+                        in stock & shipped overnight
+                    </p>
+
+                    <ul class="hero-list">
+                        <li>100% online medical visit. Injections and oral options available.</li>
+                        <li>Prescription & telemed visits included. No insurance required.</li>
+                        <li>Same price, every dose. No hidden fees.</li>
+                        <li>Free shipping. Most orders arrive within 1–2 days.</li>
+                    </ul>
+
+                    <div class="hero-buttons d-flex align-items-center flex-wrap">
+                        <a href="#" class="btn btn-primary-custom">Get It Now</a>
+
+                        <div class="watch-highlight d-flex align-items-center ms-3">
+                            <button class="play-btn" id="playBtn">▶</button>
+                            <span class="ms-2">Watch Highlight</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- RIGHT SIDE -->
+                <div class="hero-image mt-5 mt-lg-0">
+
+                    <!-- Floating Product 1 -->
+                    <div class="floating-product product-1">
+                        <img src="images/product_1.png" class="img-fluid hero-section-product" alt="Product 1">
+                    </div>
+
+                    <!-- Floating Product 2 -->
+                    <div class="floating-product product-2">
+                        <img src="images/product_2.png" class="img-fluid hero-section-product" alt="Product 2">
+                    </div>
+
+                    <!-- Model Image -->
+                    <img src="images/hero-section-model.png" alt="Fitness Model" class="img-fluid hero-img">
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= SECTION 2 ================= -->
+    <section id="calculator" class="progress-section section-space">
+        <div class="container">
+            <div class="row align-items-stretch">
+
+                <!-- LEFT: BEFORE AFTER -->
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <div class="before-after-wrapper">
+                        <div class="before-after-container" id="beforeAfter">
+                            <img src="images/before.jpg" class="img-fluid before-img" alt="Before">
+                            <img src="images/after.jpg" class="img-fluid after-img" alt="After">
+                            <span class="label-before">BEFORE</span>
+                            <span class="label-after">AFTER</span>
+                            <div class="slider-line" id="sliderLine"></div>
+                            <input type="range" min="0" max="100" value="50" class="slider-range" id="imageSlider">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RIGHT: LBS CALCULATOR -->
+                <div class="col-lg-6">
+                    <div class="calculator-box p-4">
+
+                        <h2 class="section-title">
+                            Curious what healthy, realistic progress could look like by next spring?
+                        </h2>
+
+                        <div class="text-center mb-4">
+                            <label class="d-block mb-2">Starting weight:</label>
+                            <input type="number" id="weightInput" class="weight-display text-center" value="200"
+                                min="120" max="400">
+                        </div>
+
+                        <input type="range" min="120" max="400" value="200" class="form-range mb-4" id="weightSlider">
+
+                        <div class="result-box text-center">
+                            <span class="d-block">Estimated Weight Loss:</span>
+                            <strong id="lossValue">40 lbs</strong>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= SECTION 3 - FULL VIDEO ================= -->
+    <section id="video" class="video-section">
+        <div class="video-wrapper">
+
+            <video id="mainVideo" playsinline autoplay muted loop preload="none" class="video-bg">
+                <source src="https://d34xic2nofw0vx.cloudfront.net/assets/images/-21cc-41d4-90b6-d445726f552d.mp4"
+                    type="video/mp4">
+            </video>
+
+            <!-- Overlay -->
+            <div class="video-overlay"></div>
+
+            <!-- Play Button -->
+            <div class="video-content text-center">
+                <button class="video-play-btn" id="openVideoBtn">
+                    <i class="bi bi-play-fill"></i>
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= SECTION 4 - SCIENCE ================= -->
+    <section id="science" class="science-section section-space">
+        <div class="container">
+            <div class="science-inner">
+                <!-- Heading -->
+                <div class="row">
+                    <div class="col-12 text-center">
+                        <h2 class="section-title">
+                            Science-Driven Weight Loss.
+                            <span>Proven & Personalized Results.</span>
+                        </h2>
+                    </div>
+                </div>
+
+                <!-- Cards -->
+                <div class="row science-row">
+
+                    <!-- Card 1 -->
+                    <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+                        <div class="science-card d-flex flex-column">
+
+                            <div class="science-card-header">
+                                <div class="science-icon">
+                                    <!-- Body Fat SVG -->
+                                    <svg viewBox="0 0 64 64">
+                                        <circle cx="32" cy="32" r="20" stroke="currentColor" stroke-width="3"
+                                            fill="none" />
+                                        <path d="M20 32h24M32 20v24" stroke="currentColor" stroke-width="3" />
+                                    </svg>
+                                </div>
+
+                                <!-- <h3>30%</h3> -->
+
+                                <h3 class="counter" data-target="30" data-suffix="%">0%</h3>
+
+                            </div>
+
+                            <p>Average reduction in body fat under medical supervision.</p>
+
+                        </div>
+                    </div>
+
+                    <!-- Card 2 (Highlight) -->
+                    <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+                        <div class="science-card highlight d-flex flex-column">
+                            <div class="science-card-header">
+                                <div class="science-icon">
+                                    <!-- Success SVG -->
+                                    <svg viewBox="0 0 64 64">
+                                        <path d="M32 10l6 12 14 2-10 9 2 14-12-6-12 6 2-14-10-9 14-2z"
+                                            stroke="currentColor" stroke-width="2" fill="none" />
+                                    </svg>
+                                </div>
+
+                                <!-- <h3>8/10</h3> -->
+
+                                <h3 class="counter" data-target="8" data-suffix="/10">0/10</h3>
+                            </div>
+
+                            <p>Participants experience visible progress within weeks.</p>
+
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+                        <div class="science-card d-flex flex-column">
+
+                            <div class="science-card-header">
+                                <div class="science-icon">
+                                    <!-- Waist SVG -->
+                                    <svg viewBox="0 0 64 64">
+                                        <path d="M20 20c5 5 5 20 0 24M44 20c-5 5-5 20 0 24" stroke="currentColor"
+                                            stroke-width="3" fill="none" />
+                                        <line x1="20" y1="32" x2="44" y2="32" stroke="currentColor" stroke-width="3" />
+                                    </svg>
+                                </div>
+
+                                <!-- <h3>6"</h3> -->
+
+                                <h3 class="counter" data-target="6" data-suffix='"'>0"</h3>
+                            </div>
+
+                            <p>Average waistline reduction in the first phase.</p>
+
+                        </div>
+                    </div>
+
+                    <!-- Card 4 (Highlight) -->
+                    <div class="col-lg-3 col-md-6">
+                        <div class="science-card highlight d-flex flex-column">
+                            <div class="science-card-header">
+                                <div class="science-icon">
+                                    <!-- Retention SVG -->
+                                    <svg viewBox="0 0 64 64">
+                                        <circle cx="32" cy="32" r="20" stroke="currentColor" stroke-width="3"
+                                            fill="none" />
+                                        <path d="M16 32h32M32 16v32" stroke="currentColor" stroke-width="3"
+                                            fill="none" />
+                                    </svg>
+                                </div>
+
+                                <!-- <h3>98%</h3> -->
+
+                                <h3 class="counter" data-target="98" data-suffix="%">0%</h3>
+                            </div>
+
+
+                            <p>Users successfully maintain their weight long term.</p>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- Animated Background -->
+        <!-- <div class="science-blob"></div> -->
+    </section>
+
+
+    <!-- ================= SECTION 5 - HOW IT WORKS ================= -->
+    <section id="how-it-works" class="how-section section-space">
+        <div class="container">
+
+            <!-- Heading -->
+            <div class="row">
+                <div class="col-12 text-center">
+                    <h2 class="section-title text-white">
+                        How It Works
+                    </h2>
+                </div>
+            </div>
+
+            <!-- Steps -->
+            <div class="row how-row">
+
+                <!-- STEP 1 -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="how-card text-center">
+
+                        <div class="how-card-header">
+                            <div class="how-icon">
+                                <i class="bi bi-clipboard-check"></i>
+                            </div>
+
+                            <div class="how-number">1</div>
+                        </div>
+
+                        <h3>Complete a Quick Assessment</h3>
+                        <p>
+                            Answer a few simple health questions online. Our licensed medical
+                            team reviews your responses to determine the best personalized
+                            weight-loss plan for you.
+                        </p>
+
+                    </div>
+                </div>
+
+                <!-- STEP 2 -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="how-card text-center">
+                        <div class="how-card-header">
+                            <div class="how-icon">
+                                <i class="bi bi-camera-video"></i>
+                            </div>
+
+                            <div class="how-number">2</div>
+
+                        </div>
+
+                        <h3>Consult With a Medical Expert</h3>
+                        <p>
+                            If needed, connect with one of our certified providers through a
+                            secure telehealth consultation to finalize your prescription and
+                            plan.
+                        </p>
+
+                    </div>
+                </div>
+
+                <!-- STEP 3 -->
+                <div class="col-lg-4 col-md-6 mx-md-auto">
+                    <div class="how-card text-center">
+
+                        <div class="how-card-header">
+                            <div class="how-icon">
+                                <i class="bi bi-box-seam"></i>
+                            </div>
+
+                            <div class="how-number">3</div>
+                        </div>
+
+                        <h3>Receive & Begin Your Journey</h3>
+                        <p>
+                            Your prescribed medication is delivered discreetly to your door.
+                            Start your medically supervised weight-loss journey with ongoing
+                            support and tracking.
+                        </p>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ================= SECTION 6 - PRODUCTS ================= -->
+    <section id="products" class="products-section section-space">
+        <div class="container">
+
+            <div class="row">
+                <div class="col-12 text-center">
+                    <h2 class="section-title">
+                        Choose Your Medication <span>From Variety of Peptivo</span>
+                    </h2>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- FULL-WIDTH SPOTLIGHT SLIDER WRAPPER -->
+        <div class="pspot-stage">
+
+            <!-- Slide counter -->
+            <div class="pspot-counter">
+                <span class="pspot-current">01</span>
+                <span class="pspot-sep">/</span>
+                <span class="pspot-total">06</span>
+            </div>
+
+            <!-- The slider -->
+            <div class="product-slider">
+
+                <!-- SLIDE 1 -->
+                <div class="pspot-slide" data-color="#25618b">
+                    <div class="pspot-card">
+                        <div class="pspot-visual">
+                            <div class="pspot-glow"></div>
+                            <span class="pspot-badge">Most Popular</span>
+                            <img src="images/product_slider_1.png" class="pspot-img" alt="GLP-1 + GIP">
+                        </div>
+                        <div class="pspot-info">
+                            <span class="pspot-label">PEPTIVO FORMULA</span>
+                            <h3 class="pspot-name">GLP-1 + GIP Medication</h3>
+                            <p class="pspot-desc">Dual-action formula that targets both appetite suppression and
+                                metabolic rate for accelerated, sustained weight loss.</p>
+                            <div class="pspot-pills">
+                                <span>Injections</span>
+                                <span>Oral Option</span>
+                                <span>Doctor Guided</span>
+                            </div>
+                            <div class="pspot-price-row">
+                                <div>
+                                    <span class="pspot-from">Starting at</span>
+                                    <strong class="pspot-price">$259</strong>
+                                </div>
+                                <a href="#" class="btn btn-primary-custom">Get It Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SLIDE 2 -->
+                <div class="pspot-slide" data-color="#3d7fa9">
+                    <div class="pspot-card">
+                        <div class="pspot-visual">
+                            <div class="pspot-glow"></div>
+                            <span class="pspot-badge pspot-badge--new">New</span>
+                            <img src="images/product_slider_2.png" class="pspot-img" alt="GLP-1 Semaglutide">
+                        </div>
+                        <div class="pspot-info">
+                            <span class="pspot-label">PEPTIVO FORMULA</span>
+                            <h3 class="pspot-name">GLP-1 Semaglutide</h3>
+                            <p class="pspot-desc">Clinically proven semaglutide compound, individually dosed by your
+                                physician for maximum efficacy and safety.</p>
+                            <div class="pspot-pills">
+                                <span>Weekly Dose</span>
+                                <span>Compounded</span>
+                                <span>FDA Approved</span>
+                            </div>
+                            <div class="pspot-price-row">
+                                <div>
+                                    <span class="pspot-from">Starting at</span>
+                                    <strong class="pspot-price">$199</strong>
+                                </div>
+                                <a href="#" class="btn btn-primary-custom">Get It Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SLIDE 3 -->
+                <div class="pspot-slide" data-color="#25618b">
+                    <div class="pspot-card">
+                        <div class="pspot-visual">
+                            <div class="pspot-glow"></div>
+                            <img src="images/product_slider_1.png" class="pspot-img" alt="Tirzepatide">
+                        </div>
+                        <div class="pspot-info">
+                            <span class="pspot-label">PEPTIVO FORMULA</span>
+                            <h3 class="pspot-name">Tirzepatide Complex</h3>
+                            <p class="pspot-desc">Next-generation compound combining GLP-1 and GIP receptor agonists for
+                                unparalleled metabolic results.</p>
+                            <div class="pspot-pills">
+                                <span>Dual Receptor</span>
+                                <span>Injections</span>
+                                <span>Fast Results</span>
+                            </div>
+                            <div class="pspot-price-row">
+                                <div>
+                                    <span class="pspot-from">Starting at</span>
+                                    <strong class="pspot-price">$289</strong>
+                                </div>
+                                <a href="#" class="btn btn-primary-custom">Get It Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SLIDE 4 -->
+                <div class="pspot-slide" data-color="#1e4e72">
+                    <div class="pspot-card">
+                        <div class="pspot-visual">
+                            <div class="pspot-glow"></div>
+                            <span class="pspot-badge pspot-badge--value">Best Value</span>
+                            <img src="images/product_slider_2.png" class="pspot-img" alt="Starter Plan">
+                        </div>
+                        <div class="pspot-info">
+                            <span class="pspot-label">PEPTIVO FORMULA</span>
+                            <h3 class="pspot-name">Starter Oral Pack</h3>
+                            <p class="pspot-desc">Perfect entry-point for patients new to GLP-1. Oral tablet form, no
+                                needles, same physician oversight and shipping.</p>
+                            <div class="pspot-pills">
+                                <span>No Needles</span>
+                                <span>Oral Tablets</span>
+                                <span>Beginner Friendly</span>
+                            </div>
+                            <div class="pspot-price-row">
+                                <div>
+                                    <span class="pspot-from">Starting at</span>
+                                    <strong class="pspot-price">$147</strong>
+                                </div>
+                                <a href="#" class="btn btn-primary-custom">Get It Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SLIDE 5 -->
+                <div class="pspot-slide" data-color="#25618b">
+                    <div class="pspot-card">
+                        <div class="pspot-visual">
+                            <div class="pspot-glow"></div>
+                            <img src="images/product_slider_1.png" class="pspot-img" alt="Maintenance Formula">
+                        </div>
+                        <div class="pspot-info">
+                            <span class="pspot-label">PEPTIVO FORMULA</span>
+                            <h3 class="pspot-name">Maintenance Formula</h3>
+                            <p class="pspot-desc">Designed for patients who've hit their goal. Lower-dose compound keeps
+                                results locked in with monthly telehealth check-ins.</p>
+                            <div class="pspot-pills">
+                                <span>Long-Term</span>
+                                <span>Low Dose</span>
+                                <span>Monthly Check-in</span>
+                            </div>
+                            <div class="pspot-price-row">
+                                <div>
+                                    <span class="pspot-from">Starting at</span>
+                                    <strong class="pspot-price">$179</strong>
+                                </div>
+                                <a href="#" class="btn btn-primary-custom">Get It Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SLIDE 6 -->
+                <div class="pspot-slide" data-color="#3d7fa9">
+                    <div class="pspot-card">
+                        <div class="pspot-visual">
+                            <div class="pspot-glow"></div>
+                            <span class="pspot-badge pspot-badge--pro">Pro</span>
+                            <img src="images/product_slider_2.png" class="pspot-img" alt="Premium Bundle">
+                        </div>
+                        <div class="pspot-info">
+                            <span class="pspot-label">PEPTIVO FORMULA</span>
+                            <h3 class="pspot-name">Premium Bundle</h3>
+                            <p class="pspot-desc">Full-spectrum program — medication, unlimited telehealth access,
+                                nutrition coaching, and priority overnight delivery.</p>
+                            <div class="pspot-pills">
+                                <span>All Inclusive</span>
+                                <span>Coaching</span>
+                                <span>Priority Ship</span>
+                            </div>
+                            <div class="pspot-price-row">
+                                <div>
+                                    <span class="pspot-from">Starting at</span>
+                                    <strong class="pspot-price">$349</strong>
+                                </div>
+                                <a href="#" class="btn btn-primary-custom">Get It Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Progress bar -->
+            <div class="pspot-progress-wrap">
+                <div class="pspot-progress-bar"></div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= SECTION 7 - ONLINE CARE ================= -->
+    <section id="online-care" class="online-care-section section-space">
+        <div class="container">
+
+            <div class="row align-items-center mb-4">
+                <div class="col-12 text-center">
+                    <h2 class="section-title text-white">Fully online care that fits your life.</h2>
+                </div>
+            </div>
+
+            <!-- TWO HORIZONTAL CARDS -->
+            <div class="row g-3">
+
+                <!-- CARD 1 -->
+                <div class="col-lg-6">
+                    <div class="care-hcard">
+                        <div class="care-hcard-img">
+                            <img src="images/online-care.jpg" alt="Telehealth">
+                            <span class="care-hcard-tag"><i class="bi bi-clock-fill"></i> 24/7</span>
+                        </div>
+                        <div class="care-hcard-body">
+                            <div class="care-hcard-icon"><i class="bi bi-camera-video-fill"></i></div>
+                            <div>
+                                <h3>24/7 Telehealth Support</h3>
+                                <p>Connect with licensed doctors anytime for personalized guidance, prescriptions, and
+                                    continuous medical support.</p>
+                                <a href="#" class="btn btn-primary-custom mt-2">Get It Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARD 2 -->
+                <div class="col-lg-6">
+                    <div class="care-hcard">
+                        <div class="care-hcard-img">
+                            <img src="images/free-shipping.jpg" alt="Shipping">
+                            <span class="care-hcard-tag"><i class="bi bi-box-seam-fill"></i> Free</span>
+                        </div>
+                        <div class="care-hcard-body">
+                            <div class="care-hcard-icon"><i class="bi bi-truck"></i></div>
+                            <div>
+                                <h3>Free Expedited Shipping</h3>
+                                <p>Fast, discreet packaging delivered directly to your door. Most orders arrive within
+                                    1–2 days, no pharmacy visit needed.</p>
+                                <a href="#" class="btn btn-primary-custom mt-2">Get It Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Mini trust strip -->
+            <div class="care-strip mt-4">
+                <span><i class="bi bi-patch-check-fill"></i> Licensed Providers</span>
+                <span><i class="bi bi-lock-fill"></i> 100% Private</span>
+                <span><i class="bi bi-credit-card-fill"></i> No Insurance Needed</span>
+                <span><i class="bi bi-arrow-repeat"></i> Cancel Anytime</span>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= SECTION 7a - TESTIMONIALS ORBIT ================= -->
+    <section id="testimonials" class="torbit-section">
+
+        <!-- Section heading above the orbit -->
+        <div class="torbit-heading">
+            <h2 class="torbit-title">Real words from <span>real patients</span></h2>
+        </div>
+
+        <!-- The full-width orbit stage -->
+        <div class="torbit-stage">
+
+            <!-- Floating testimonial quotes — positioned absolutely around product -->
+
+            <!-- TOP-LEFT cluster -->
+            <div class="tq tq--top-left-1">
+                <p class="tq-text">Very easy and convenient for a very busy working lady.</p>
+                <div class="tq-badge"><i class="bi bi-patch-check-fill"></i> Verified Peptivo Customer</div>
+            </div>
+
+            <div class="tq tq--top-left-2">
+                <p class="tq-text">Very nice and informative Dr. Quick and easy!</p>
+                <div class="tq-badge"><i class="bi bi-patch-check-fill"></i> Verified Peptivo Customer</div>
+            </div>
+
+            <div class="tq tq--mid-left">
+                <p class="tq-text">Everyone I have contact with has been so helpful!</p>
+                <div class="tq-badge"><i class="bi bi-patch-check-fill"></i> Verified Peptivo Customer</div>
+            </div>
+
+            <div class="tq tq--bot-left">
+                <p class="tq-text">The company and doctors are amazing — they take care of you.</p>
+                <div class="tq-badge"><i class="bi bi-patch-check-fill"></i> Verified Peptivo Customer</div>
+            </div>
+
+            <!-- TOP-RIGHT cluster -->
+            <div class="tq tq--top-right-1">
+                <p class="tq-text">…the weight vanished!</p>
+                <div class="tq-badge"><i class="bi bi-patch-check-fill"></i> Verified Peptivo Customer</div>
+            </div>
+
+            <div class="tq tq--top-right-2">
+                <p class="tq-text">Every person I have contact with shows compassion.</p>
+                <div class="tq-badge"><i class="bi bi-patch-check-fill"></i> Verified Peptivo Customer</div>
+            </div>
+
+            <div class="tq tq--bot-right">
+                <p class="tq-text">NP was very helpful and friendly!</p>
+                <div class="tq-badge"><i class="bi bi-patch-check-fill"></i> Verified Peptivo Customer</div>
+            </div>
+
+            <div class="tq tq--mid-right">
+                <p class="tq-text">Lost 34 lbs in 4 months. Couldn't believe it was real.</p>
+                <div class="tq-badge"><i class="bi bi-patch-check-fill"></i> Verified Peptivo Customer</div>
+            </div>
+
+            <!-- CENTER: Product bottle -->
+            <div class="torbit-product">
+                <div class="torbit-product-glow"></div>
+                <img src="images/product_slider_1.png" alt="Peptivo GLP-1 Medication"
+                    class="torbit-product-img torbit-product-1">
+                <img src="images/product_slider_2.png" alt="Peptivo GLP-1 Medication"
+                    class="torbit-product-img torbit-product-2">
+                <div class="torbit-product-label">
+                    <span class="tpl-top">PRESCRIPTION</span>
+                    <span class="tpl-big">GLP-1</span>
+                    <span class="tpl-bot">MEDICATION</span>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Bottom CTA strip -->
+        <div class="torbit-cta-strip">
+            <div class="tocs-stat"><strong>4.9★</strong><span>Average Rating</span></div>
+            <div class="tocs-divider"></div>
+            <div class="tocs-stat"><strong>100k+</strong><span>Verified Patients</span></div>
+            <div class="tocs-divider"></div>
+            <div class="tocs-stat"><strong>98%</strong><span>Recommend Peptivo</span></div>
+            <a href="#" class="btn btn-primary-custom tocs-btn">Start Your Journey</a>
+        </div>
+
+    </section>
+
+    <!-- ================= SECTION 8 - DESIGNED BY DOCTORS ================= -->
+    <section id="doctors" class="doctors-section section-space">
+        <div class="container">
+
+            <!-- Section heading -->
+            <div class="row mb-5">
+                <div class="col-12 text-center">
+                    <h2 class="section-title">Designed by <span>Leading Doctors</span></h2>
+                    <p class="doctors-subtitle">Board-certified physicians with decades of metabolic &amp; weight-loss
+                        expertise behind every Peptivo plan.</p>
+                </div>
+            </div>
+
+            <!-- CLINIC PANEL LAYOUT -->
+            <div class="dcp-stage">
+
+                <!-- LEFT: Featured large portrait + info -->
+                <div class="dcp-featured">
+
+                    <!-- Portrait area -->
+                    <div class="dcp-portrait-wrap">
+                        <img src="images/doctor1.jpg" class="dcp-portrait" id="dcpPortrait" alt="Dr. Sophia Taylor">
+
+                        <!-- Gradient overlay at bottom -->
+                        <div class="dcp-portrait-overlay"></div>
+
+                        <!-- Specialty tag floating over image -->
+                        <div class="dcp-spec-tag" id="dcpSpecTag">
+                            <i class="bi bi-patch-check-fill"></i>
+                            <span id="dcpSpecText">Metabolic Medicine</span>
+                        </div>
+
+                        <!-- Live experience badge -->
+                        <div class="dcp-exp-badge" id="dcpExpBadge">
+                            <strong id="dcpExpYrs">14</strong>
+                            <span>yrs exp.</span>
+                        </div>
+                    </div>
+
+                    <!-- Info panel below portrait -->
+                    <div class="dcp-info">
+                        <div class="dcp-info-top">
+                            <div>
+                                <h3 class="dcp-name" id="dcpName">Dr. Sophia Taylor</h3>
+                                <p class="dcp-title" id="dcpTitle">Lead Metabolic Physician, Peptivo</p>
+                            </div>
+                            <a href="#" class="btn btn-primary-custom dcp-cta">Get It Now</a>
+                        </div>
+
+                        <!-- Quote -->
+                        <blockquote class="dcp-quote" id="dcpQuote">
+                            "Every patient deserves a plan built around their biology — not a generic protocol. That's
+                            exactly what Peptivo delivers."
+                        </blockquote>
+
+                        <!-- Credential pills -->
+                        <div class="dcp-creds" id="dcpCreds">
+                            <span><i class="bi bi-mortarboard-fill"></i> Harvard Medical School</span>
+                            <span><i class="bi bi-hospital-fill"></i> Board Certified</span>
+                            <span><i class="bi bi-people-fill"></i> 2,400+ Patients</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- RIGHT: Vertical thumbnail selector -->
+                <div class="dcp-thumbs">
+
+                    <p class="dcp-thumbs-label">Our Physicians</p>
+
+                    <!-- Thumb 1 — active -->
+                    <div class="dcp-thumb active" data-index="0" data-img="images/doctor1.jpg"
+                        data-name="Dr. Sophia Taylor" data-title="Lead Metabolic Physician, Peptivo"
+                        data-spec="Metabolic Medicine" data-exp="14"
+                        data-quote="Every patient deserves a plan built around their biology — not a generic protocol. That's exactly what Peptivo delivers."
+                        data-creds='["Harvard Medical School","Board Certified","2,400+ Patients"]'>
+                        <div class="dcp-thumb-img">
+                            <img src="images/doctor1.jpg" alt="Dr. Sophia Taylor">
+                        </div>
+                        <div class="dcp-thumb-info">
+                            <strong>Dr. Sophia Taylor</strong>
+                            <span>Metabolic Medicine</span>
+                        </div>
+                        <div class="dcp-thumb-bar"></div>
+                    </div>
+
+                    <!-- Thumb 2 -->
+                    <div class="dcp-thumb" data-index="1" data-img="images/doctor2.jpg" data-name="Dr. James Anderson"
+                        data-title="Senior Endocrinologist, Peptivo" data-spec="Endocrinology" data-exp="18"
+                        data-quote="Sustainable weight loss starts with understanding hormones — we pair every patient's medication with ongoing endocrine monitoring."
+                        data-creds='["Johns Hopkins Graduate","Board Certified","3,100+ Patients"]'>
+                        <div class="dcp-thumb-img">
+                            <img src="images/doctor2.jpg" alt="Dr. James Anderson">
+                        </div>
+                        <div class="dcp-thumb-info">
+                            <strong>Dr. James Anderson</strong>
+                            <span>Endocrinology</span>
+                        </div>
+                        <div class="dcp-thumb-bar"></div>
+                    </div>
+
+                    <!-- Thumb 3 -->
+                    <div class="dcp-thumb" data-index="2" data-img="images/doctor3.jpg" data-name="Dr. Michael Carter"
+                        data-title="Internal Medicine Director, Peptivo" data-spec="Internal Medicine" data-exp="11"
+                        data-quote="GLP-1 therapy works — but only when it's managed correctly. Our whole-body approach makes the difference between short-term and lasting results."
+                        data-creds='["Mayo Clinic Fellow","Board Certified","1,800+ Patients"]'>
+                        <div class="dcp-thumb-img">
+                            <img src="images/doctor3.jpg" alt="Dr. Michael Carter">
+                        </div>
+                        <div class="dcp-thumb-info">
+                            <strong>Dr. Michael Carter</strong>
+                            <span>Internal Medicine</span>
+                        </div>
+                        <div class="dcp-thumb-bar"></div>
+                    </div>
+
+                    <!-- Thumb 4 -->
+                    <div class="dcp-thumb" data-index="3" data-img="images/doctor4.jpg" data-name="Dr. Emily Brown"
+                        data-title="Bariatric Care Specialist, Peptivo" data-spec="Bariatric Care" data-exp="9"
+                        data-quote="Weight loss isn't just physical — it's deeply personal. I make sure every Peptivo patient feels heard, supported, and empowered."
+                        data-creds='["Stanford Medicine","Board Certified","1,200+ Patients"]'>
+                        <div class="dcp-thumb-img">
+                            <img src="images/doctor4.jpg" alt="Dr. Emily Brown">
+                        </div>
+                        <div class="dcp-thumb-info">
+                            <strong>Dr. Emily Brown</strong>
+                            <span>Bariatric Care</span>
+                        </div>
+                        <div class="dcp-thumb-bar"></div>
+                    </div>
+
+                    <!-- Trust strip at bottom -->
+                    <div class="dcp-trust">
+                        <i class="bi bi-shield-check"></i>
+                        All physicians are board-certified and licensed in the U.S.
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ================= SECTION 9 - BEFORE AFTER ================= -->
+    <section id="before-after" class="ba-section section-space">
+
+        <div class="container">
+            <div class="row mb-4">
+                <div class="col-12 text-center">
+                    <h2 class="section-title text-white">Real Before &amp; After Results
+                        <span style="color:var(--accent); display: block;">Personalized Care. Proven Results.</span>
+                    </h2>
+                </div>
+            </div>
+        </div>
+
+        <!-- Infinite Scroll Wrapper -->
+        <div class="ba-marquee">
+            <div class="ba-track">
+
+                <div class="ba-card">
+                    <div class="ba-img">
+                        <img src="images/ba-1.jpg" alt="Helen F.">
+                        <span class="ba-lbs">−85 lbs</span>
+                    </div>
+                    <div class="ba-body">
+                        <div class="ba-name-row">
+                            <strong>Helen F.</strong>
+                            <span>7 months</span>
+                        </div>
+                        <p>"I finally feel like myself again."</p>
+                        <a href="#" class="btn btn-primary-custom btn-sm-custom">Get It Now</a>
+                    </div>
+                </div>
+
+                <div class="ba-card">
+                    <div class="ba-img">
+                        <img src="images/ba-2.jpg" alt="Michael P.">
+                        <span class="ba-lbs">−42 lbs</span>
+                    </div>
+                    <div class="ba-body">
+                        <div class="ba-name-row">
+                            <strong>Michael P.</strong>
+                            <span>4 months</span>
+                        </div>
+                        <p>"Real results, no gimmicks."</p>
+                        <a href="#" class="btn btn-primary-custom btn-sm-custom">Get It Now</a>
+                    </div>
+                </div>
+
+                <div class="ba-card">
+                    <div class="ba-img">
+                        <img src="images/ba-3.jpg" alt="Lim Y.">
+                        <span class="ba-lbs">−48 lbs</span>
+                    </div>
+                    <div class="ba-body">
+                        <div class="ba-name-row">
+                            <strong>Lim Y.</strong>
+                            <span>5 months</span>
+                        </div>
+                        <p>"Amazing doctor support all the way."</p>
+                        <a href="#" class="btn btn-primary-custom btn-sm-custom">Get It Now</a>
+                    </div>
+                </div>
+
+                <div class="ba-card">
+                    <div class="ba-img">
+                        <img src="images/ba-4.jpg" alt="John S.">
+                        <span class="ba-lbs">−48 lbs</span>
+                    </div>
+                    <div class="ba-body">
+                        <div class="ba-name-row">
+                            <strong>John S.</strong>
+                            <span>5 months</span>
+                        </div>
+                        <p>"Kept me accountable every step."</p>
+                        <a href="#" class="btn btn-primary-custom btn-sm-custom">Get It Now</a>
+                    </div>
+                </div>
+
+                <!-- DUPLICATES FOR SEAMLESS LOOP -->
+                <div class="ba-card">
+                    <div class="ba-img"><img src="images/ba-1.jpg" alt=""><span class="ba-lbs">−85 lbs</span></div>
+                    <div class="ba-body">
+                        <div class="ba-name-row"><strong>Helen F.</strong><span>7 months</span></div>
+                        <p>"I finally feel like myself again."</p><a href="#"
+                            class="btn btn-primary-custom btn-sm-custom">Get It Now</a>
+                    </div>
+                </div>
+                <div class="ba-card">
+                    <div class="ba-img"><img src="images/ba-2.jpg" alt=""><span class="ba-lbs">−42 lbs</span></div>
+                    <div class="ba-body">
+                        <div class="ba-name-row"><strong>Michael P.</strong><span>4 months</span></div>
+                        <p>"Real results, no gimmicks."</p><a href="#" class="btn btn-primary-custom btn-sm-custom">Get
+                            It Now</a>
+                    </div>
+                </div>
+                <div class="ba-card">
+                    <div class="ba-img"><img src="images/ba-3.jpg" alt=""><span class="ba-lbs">−48 lbs</span></div>
+                    <div class="ba-body">
+                        <div class="ba-name-row"><strong>Lim Y.</strong><span>5 months</span></div>
+                        <p>"Amazing doctor support all the way."</p><a href="#"
+                            class="btn btn-primary-custom btn-sm-custom">Get It Now</a>
+                    </div>
+                </div>
+                <div class="ba-card">
+                    <div class="ba-img"><img src="images/ba-4.jpg" alt=""><span class="ba-lbs">−48 lbs</span></div>
+                    <div class="ba-body">
+                        <div class="ba-name-row"><strong>John S.</strong><span>5 months</span></div>
+                        <p>"Kept me accountable every step."</p><a href="#"
+                            class="btn btn-primary-custom btn-sm-custom">Get It Now</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- ================= SECTION 10 - SWITCH TO PEPTIVO ================= -->
+    <section id="switch" class="switch-section section-space">
+        <div class="container">
+            <div class="row align-items-center g-5">
+
+                <!-- LEFT: IMAGE COLLAGE -->
+                <div class="col-lg-6">
+                    <div class="switch-visual">
+
+                        <!-- Big image -->
+                        <div class="switch-img-main">
+                            <img src="images/switch_big.png" alt="Peptivo results">
+                        </div>
+
+                        <!-- Two small stacked images -->
+                        <div class="switch-img-stack">
+                            <div class="switch-img-thumb">
+                                <img src="images/switch_small_1.png" alt="">
+                            </div>
+                            <div class="switch-img-thumb">
+                                <img src="images/switch_small_2.png" alt="">
+                            </div>
+                        </div>
+
+                        <!-- Floating stat card -->
+                        <div class="switch-float-card">
+                            <div class="switch-float-icon">
+                                <i class="bi bi-graph-down-arrow"></i>
+                            </div>
+                            <div>
+                                <strong>−85 lbs</strong>
+                                <span>avg. patient result</span>
+                            </div>
+                        </div>
+
+                        <!-- Floating trust badge -->
+                        <div class="switch-float-badge">
+                            <i class="bi bi-patch-check-fill"></i> Medically Supervised
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- RIGHT: CONTENT -->
+                <div class="col-lg-6">
+                    <div class="switch-content-new">
+
+                        <h2 class="switch-headline">
+                            Your transformation<br>starts <span>today.</span>
+                        </h2>
+
+                        <p class="switch-body">
+                            Peptivo delivers medically supervised weight loss backed by real science —
+                            personalized care, doctor-reviewed prescriptions, and fast delivery designed around your
+                            life.
+                        </p>
+
+                        <ul class="hero-list switch-list">
+                            <li>Doctor-guided GLP-1 treatment plans</li>
+                            <li>Fast &amp; discreet home delivery</li>
+                            <li>No insurance required — ever</li>
+                            <li>Ongoing telehealth support included</li>
+                        </ul>
+
+                        <!-- Mini trust row -->
+                        <div class="switch-trust-row">
+                            <div class="switch-trust-item">
+                                <strong>100k+</strong>
+                                <span>Patients</span>
+                            </div>
+                            <div class="switch-trust-divider"></div>
+                            <div class="switch-trust-item">
+                                <strong>$147</strong>
+                                <span>Starting at</span>
+                            </div>
+                            <div class="switch-trust-divider"></div>
+                            <div class="switch-trust-item">
+                                <strong>1–2 days</strong>
+                                <span>Delivery</span>
+                            </div>
+                        </div>
+
+                        <a href="#" class="btn btn-primary-custom">Get It Now</a>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= SECTION - REAL RESULTS ================= -->
+    <section id="results" class="results-section section-space">
+        <div class="container">
+
+            <div class="row">
+                <div class="col-12 text-center">
+                    <h2 class="section-title">
+                        Find Yourself With
+                        <span>Smiles. Confidence. Transformations.</span>
+                    </h2>
+                </div>
+            </div>
+
+            <div class="results-grid">
+
+                <!-- Left Column -->
+                <div class="results-col">
+                    <div class="results-img small">
+                        <img src="images/result_1.jpg" alt="">
+                    </div>
+                    <div class="results-img large">
+                        <img src="images/result_2.jpg" alt="">
+                    </div>
+                </div>
+
+                <!-- Center Column -->
+                <div class="results-col center-col">
+                    <div class="results-img medium">
+                        <img src="images/result_3.jpg" alt="">
+                    </div>
+                    <div class="results-img medium">
+                        <img src="images/result_4.jpg" alt="">
+                    </div>
+                </div>
+
+                <!-- Right Column -->
+                <div class="results-col">
+                    <div class="results-img large">
+                        <img src="images/result_5.jpg" alt="">
+                    </div>
+                    <div class="results-img small">
+                        <img src="images/result_6.jpg" alt="">
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= SECTION 11 - BENEFITS OF PEPTIVO ================= -->
+    <section id="benefits" class="benefits-section section-space">
+        <div class="container">
+
+            <div class="row mb-4">
+                <div class="col-12 text-center">
+                    <h2 class="section-title text-white">
+                        Unlock the Life-Changing Benefits
+                        <span style="color:var(--accent); display: block;">of Peptivo GLP-1 Treatment</span>
+                    </h2>
+                    <p class="benefits-subtitle text-white">
+                        Clinically guided weight loss designed to regulate appetite, improve metabolic health, and
+                        support long-term results.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Compact 3-col benefit grid -->
+            <div class="benefits-grid">
+
+                <div class="benefit-item">
+                    <div class="benefit-item-icon">
+                        <svg viewBox="0 0 40 40" fill="none">
+                            <path d="M20 8v24M8 20h24" stroke="currentColor" stroke-width="3" stroke-linecap="round" />
+                            <circle cx="20" cy="20" r="16" stroke="currentColor" stroke-width="2" />
+                        </svg>
+                    </div>
+                    <div class="benefit-item-text">
+                        <h4>Rapid Weight Reduction</h4>
+                        <p>Measurable fat loss within the first few months, under expert medical supervision.</p>
+                    </div>
+                </div>
+
+                <div class="benefit-item">
+                    <div class="benefit-item-icon">
+                        <svg viewBox="0 0 40 40" fill="none">
+                            <path d="M20 8c-6 0-12 5-12 12 0 5 3 9 7 11l5 3 5-3c4-2 7-6 7-11 0-7-6-12-12-12z"
+                                stroke="currentColor" stroke-width="2" />
+                        </svg>
+                    </div>
+                    <div class="benefit-item-text">
+                        <h4>Improved Heart Health</h4>
+                        <p>Strengthen cardiometabolic markers and overall cardiovascular wellness.</p>
+                    </div>
+                </div>
+
+                <div class="benefit-item">
+                    <div class="benefit-item-icon">
+                        <svg viewBox="0 0 40 40" fill="none">
+                            <circle cx="20" cy="20" r="10" stroke="currentColor" stroke-width="2" />
+                            <path d="M20 14v6l4 4" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <div class="benefit-item-text">
+                        <h4>Better Blood Sugar</h4>
+                        <p>Maintain stable glucose levels with physician-monitored dosing adjustments.</p>
+                    </div>
+                </div>
+
+                <div class="benefit-item">
+                    <div class="benefit-item-icon">
+                        <svg viewBox="0 0 40 40" fill="none">
+                            <circle cx="20" cy="16" r="6" stroke="currentColor" stroke-width="2" />
+                            <path d="M8 34c0-6.627 5.373-12 12-12s12 5.373 12 12" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <div class="benefit-item-text">
+                        <h4>Enhanced Quality of Life</h4>
+                        <p>Feel more energized, confident, and in control of your health every day.</p>
+                    </div>
+                </div>
+
+                <div class="benefit-item">
+                    <div class="benefit-item-icon">
+                        <svg viewBox="0 0 40 40" fill="none">
+                            <path d="M10 20h20M10 14h20M10 26h14" stroke="currentColor" stroke-width="2.5"
+                                stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <div class="benefit-item-text">
+                        <h4>Long-Term Maintenance</h4>
+                        <p>Sustain results with structured medical follow-ups and personalized plans.</p>
+                    </div>
+                </div>
+
+                <div class="benefit-item">
+                    <div class="benefit-item-icon">
+                        <svg viewBox="0 0 40 40" fill="none">
+                            <path d="M20 12c-4.4 0-8 3.6-8 8s3.6 8 8 8 8-3.6 8-8-3.6-8-8-8z" stroke="currentColor"
+                                stroke-width="2" />
+                            <path d="M20 16v4l3 3" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <div class="benefit-item-text">
+                        <h4>Reduced Appetite</h4>
+                        <p>GLP-1 naturally suppresses cravings, making your journey sustainable long-term.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="text-center mt-5">
+                <a href="#" class="btn btn-appointment">Get It Now</a>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ================= SECTION 12 - FAQ ================= -->
+    <section id="faq" class="faq-section section-space">
+        <div class="container">
+            <div class="row align-items-start">
+
+                <!-- LEFT CONTENT -->
+                <div class="col-lg-5 mb-5 mb-lg-0">
+
+                    <span class="faq-label">GOT QUESTIONS?</span>
+
+                    <h2 class="section-title">
+                        We've got answers.
+                    </h2>
+
+                    <p class="faq-subtext">
+                        Everything you need to know about starting your GLP-1 journey with Peptivo — clear, honest, and
+                        jargon-free.
+                    </p>
+
+                    <div class="faq-stats">
+                        <div class="faq-stat">
+                            <h3>100,000+</h3>
+                            <p>patients served successfully</p>
+                        </div>
+
+                        <div class="faq-stat">
+                            <h3>$147</h3>
+                            <p>starting price, no hidden fees</p>
+                        </div>
+
+                        <div class="faq-stat">
+                            <h3>1–2 days</h3>
+                            <p>average delivery time</p>
+                        </div>
+                    </div>
+
+                    <a href="#" class="btn btn-primary-custom mt-3">Get It Now</a>
+
+                </div>
+
+                <!-- RIGHT ACCORDION -->
+                <div class="col-lg-7">
+
+                    <div class="faq-accordion">
+
+                        <div class="faq-item active">
+                            <div class="faq-question">
+                                What is GLP-1 medication and how does it work?
+                                <span class="faq-icon">⌃</span>
+                            </div>
+                            <div class="faq-answer">
+                                GLP-1 medications help regulate appetite and improve metabolic function.
+                                With <strong>Peptivo</strong>, this treatment is medically supervised to ensure safe,
+                                sustainable weight loss results.
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                How fast can I expect to lose weight?
+                                <span class="faq-icon">⌃</span>
+                            </div>
+                            <div class="faq-answer">
+                                Most patients begin seeing visible progress within weeks.
+                                Results vary based on consistency and medical guidance.
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                Are there any side effects?
+                                <span class="faq-icon">⌃</span>
+                            </div>
+                            <div class="faq-answer">
+                                Some individuals may experience mild digestive symptoms
+                                during early stages. Our medical team monitors your progress closely.
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                Do I need insurance?
+                                <span class="faq-icon">⌃</span>
+                            </div>
+                            <div class="faq-answer">
+                                No insurance required. Transparent pricing with no hidden fees.
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- ================= SECTION 13 - FOOTER ================= -->
+    <footer class="footer-section section-space">
+
+        <div class="container">
+
+            <div class="row footer-top">
+
+                <!-- LEFT COLUMN -->
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <div class="footer-brand">
+
+                        <img src="images/peptivo_logo_footer.png" alt="Peptivo Logo" class="footer-logo img-fluid">
+
+                        <p class="footer-desc">
+                            Peptivo provides science-backed, doctor-guided weight loss solutions
+                            delivered directly to your door with full online support.
+                        </p>
+
+                        <div class="footer-social">
+                            <a href="#"><i class="bi bi-facebook"></i></a>
+                            <a href="#"><i class="bi bi-instagram"></i></a>
+                            <a href="#"><i class="bi bi-linkedin"></i></a>
+                            <a href="#"><i class="bi bi-youtube"></i></a>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- SUPPORT -->
+                <div class="col-lg-2 col-md-6 mb-4 mb-lg-0">
+                    <h4 class="footer-heading">Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Getting Started</a></li>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Track Order</a></li>
+                        <li><a href="#">Report Issue</a></li>
+                        <li><a href="#">Live Chat</a></li>
+                    </ul>
+                </div>
+
+                <!-- CONTACT -->
+                <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+                    <h4 class="footer-heading">Contact Us</h4>
+                    <ul class="footer-links">
+                        <li><i class="bi bi-telephone"></i> +1 (800) 123-4567</li>
+                        <li><i class="bi bi-envelope"></i>
+                            <a href="/cdn-cgi/l/email-protection" class="__cf_email__"
+                                data-cfemail="0a797f7a7a65787e4a7a6f7a7e637c6524696567">support@peptivo.com</a>
+                        </li>
+                        <li><i class="bi bi-geo-alt"></i> 123 Wellness Ave, New York, NY</li>
+                    </ul>
+                </div>
+
+                <!-- COMPANY -->
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="footer-heading">Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Medical Team</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- Bottom -->
+            <div class="footer-bottom text-center mt-5">
+                <p>© 2026 <strong>Peptivo</strong>. All Rights Reserved.</p>
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- jQuery (REQUIRED for Slick) -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <!-- Slick JS -->
+    <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Your Custom JS -->
+    <script src="js/custom.js"></script>
+
+</body>
+
+</html>

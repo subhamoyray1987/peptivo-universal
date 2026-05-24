@@ -1,0 +1,270 @@
+/* =========================================
+   RESPONSIVE.CSS (Optimized & Grouped)
+========================================= */
+
+
+/* =========================================
+   ≤ 1200px  (Large Tablets / Small Laptops)
+========================================= */
+
+@media (max-width: 1200px) {
+
+  .section-space {
+    padding: 4rem 0;
+  }
+
+}
+
+
+/* =========================================
+   ≤ 991px  (Tablets)
+========================================= */
+
+@media (max-width: 991px) {
+
+  /* ---------- Section Spacing ---------- */
+  .section-space {
+    padding: 3.5rem 0;
+  }
+
+  /* ---------- Headings ---------- */
+  h2,
+  h2.section-title {
+    font-size: 2rem;          /* ~32px */
+    padding-bottom: 1.5rem !important;
+  }
+
+  h3 {
+    font-size: 1.25rem;       /* Bootstrap aligned */
+  }
+
+  h4 {
+    font-size: 1rem;
+  }
+
+  /* ---------- Navbar ---------- */
+  .mobile-hide {
+    display: none !important;
+  }
+
+  .desktop-hide-mobile-show {
+    display: block;
+  }
+
+  .navbar{
+    background: var(--white);
+    padding-top: 15px;
+    padding-bottom: 15px;
+  }
+
+  .navbar-collapse {
+    text-align: left !important;
+    height: 90dvh;
+     overflow-y: auto;
+  }
+
+  .navbar-collapse {
+    text-align: left !important;
+  }
+
+  .navbar-nav {
+    align-items: flex-start !important;
+  }
+
+  .nav-item {
+    width: 100%;
+    padding: 0.4rem 0;
+  }
+
+  /* ---------- Hero Section ---------- */
+  .hero-section {
+    padding: 6rem 0 0;
+    text-align: center;
+  }
+
+  .hero-wrapper{
+    gap: 0;
+  }
+
+  .hero-content h1 {
+    font-size: 2.2rem;
+    
+  }
+
+  .hero-content h1,
+  .hero-content p,
+  .hero-list li{
+    text-align: left;
+  }
+
+  .hero-img {
+    transform: none;
+  }
+
+  .hero-section-product{
+    max-width: 120px;
+  }
+
+  .floating-product {
+    /* display: none; */
+  }
+
+  .product-1, .product-2 {
+    width: 140px;
+  }
+
+  /* ---------- Cards ---------- */
+  .science-card,
+  .how-card,
+  .care-card,
+  .product-inner {
+    padding: 2rem 1.5rem;
+  }
+
+  /* ---------- Before After ---------- */
+  .before-after-container {
+    min-height: 400px;
+  }
+
+  /* .results-grid {
+    flex-direction: column;
+  }*/
+
+  /* .results-img.small,
+  .results-img.medium,
+  .results-img.large {
+    height: 300px;
+  }  */
+
+}
+
+
+/* =========================================
+   ≤ 768px  (Mobile Landscape / Small Tablets)
+========================================= */
+
+@media (max-width: 768px) {
+
+  /* ---------- Section Spacing ---------- */
+  .section-space {
+    padding: 3rem 0;
+  }
+
+  /* ---------- Typography ---------- */
+  h2,
+  h2.section-title {
+    font-size: 1.85rem;       /* ~30px */
+  }
+
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+
+  .hero-image{
+    width: 100%;
+  }
+
+  .product-1{
+    left: 0;
+  }
+
+  .product-2{
+    right: 0;
+  }
+
+  /* ---------- Cards ---------- */
+  .science-card,
+  .how-card,
+  .care-card,
+  .product-inner {
+    padding: 1.8rem 1.3rem;
+  }
+
+  /* ---------- Before After ---------- */
+  .before-after-container {
+    min-height: 350px;
+  }
+
+
+
+}
+
+/* =========================================
+   ≤ 640px  (Mobile Portrait)
+========================================= */
+
+@media (max-width: 640px) {
+  .hero-img {
+        max-width: 400px;
+    }
+}
+
+/* =========================================
+   ≤ 576px  (Mobile Portrait)
+========================================= */
+
+@media (max-width: 576px) {
+
+    .hero-img {
+        max-width: 350px;
+    }
+
+  /* ---------- Section Spacing ---------- */
+  .section-space {
+    padding: 2.5rem 0;
+  }
+
+  /* ---------- Typography ---------- */
+  h2,
+  h2.section-title {
+    font-size: 1.6rem;        /* ~26px */
+  }
+
+  h3 {
+    font-size: 1.1rem;
+  }
+
+  h4 {
+    font-size: 0.95rem;
+  }
+
+  .hero-content h1 {
+    font-size: 1.75rem;
+  }
+
+  /* ---------- Cards ---------- */
+  .science-card,
+  .how-card,
+  .care-card,
+  .product-inner {
+    padding: 1.5rem 1.2rem;
+  }
+
+  .care-hcard-body{
+    flex: initial;
+  }
+
+  /* ---------- Before After ---------- */
+  .before-after-container {
+    min-height: 300px;
+  }
+
+    .product-1, .product-2 {
+        width: 110px;
+    }
+
+    .hero-section-product {
+        max-width: 90px;
+    }
+
+}
+
+/* =========================================
+   ≤ 480px  (Mobile Landscape / Small Tablets)
+========================================= */
+
+@media (max-width: 576px) {
+    .hero-img {
+        max-width: 320px;
+    }
+}
